@@ -111,6 +111,7 @@
 * [MuseScore](https://musescore.org/)
 * [LilyPond](http://lilypond.org/)
 * [GuitarPro](https://www.guitar-pro.com/en/)
+* [Guess the Animal Sound Quiz](https://guesstheanimalgame.com/guess-the-animal-sound) - Free zero-ad browser Web Audio wildlife identification quiz featuring 163 real field-recorded animal and bird calls.
 
 ## Other Awesome Lists
 
